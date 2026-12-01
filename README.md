@@ -119,4 +119,4 @@ Si el id no existe, el controlador ejecuta `abort_if(..., 404)` y Laravel devuel
 
 ## Nota sobre los datos
 
-Los precios, horarios y descripciones son **referenciales** y se usan únicamente con fines académicos.
+Los precios, horarios y descripciones son **referenciales** y se usan únicamente con fines de la actividad.
